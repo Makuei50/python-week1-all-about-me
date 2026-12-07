@@ -12,8 +12,8 @@ This is my first Python program. It introduces me using variables and the `print
 Hello! My name is Makuei Geu Makuei.
 I am 29 years old.
 My favourite language is English.
-My goal this year is to make Refuge to Reach Tech Hub a success by attracting both students and funders.
-I am learning Python to help me reach that goal.
+My goal for this course is to perfect my Python skills to advance my web development and data analysis skills.
+Thank you for reading about me!
 ```
 
 ## How to run it
